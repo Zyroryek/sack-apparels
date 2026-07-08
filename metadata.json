@@ -1,0 +1,6 @@
+{
+  "name": "Sack Apparels",
+  "description": "Tamil Nadu's Premium Custom Apparel Store and Designer Studio",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

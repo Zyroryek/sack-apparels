@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-saffron: #ff9933;
+  --color-brand-saffron-dark: #8f4e00;
+  --color-brand-teal: #096969;
+  --color-brand-teal-dark: #004f4f;
+  --color-brand-teal-light: #a2f0ef;
+  --color-brand-charcoal: #1c1b1b;
+  --color-brand-bg: #fcf9f8;
+  --color-brand-surface-low: #f6f3f2;
+  --color-brand-surface-lowest: #ffffff;
+  --color-brand-outline: #887364;
+  --color-brand-outline-variant: #dbc2b0;
+  
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Hanken Grotesk", sans-serif;
+  
+  --animate-fade-in-up: fade-in-up 0.8s ease forwards;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-charcoal);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+/* Customized scrollbars for a clean premium finish */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-surface-low);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-outline-variant);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-outline);
+}
